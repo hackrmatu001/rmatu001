@@ -1,5 +1,5 @@
 # Rodrigo Alejandro Matus Pezo 🇨🇱
-**CIO | Jefe de Infraestructura y Operaciones TI | Ingeniero Civil en Electrónica | Ethical Hacker & Lead Cybersecurity | CISO | Ingeniero de Proyectos TI**
+**CIO | Jefe de Infraestructura y Operaciones TI | Ingeniero Civil en Electrónica | Ethical Hacker & Lead Cybersecurity | CISO | Ingeniero de Proyectos TI | Perito Forense Digital**
 
 Profesional con más de 20 años de experiencia liderando equipos multidisciplinarios y proyectos tecnológicos de alta complejidad tanto en el sector público como privado. Especializado en **Seguridad de la Información (CISO)**, **Ethical Hacking**, **Análisis Forense Digital**, **Gestión de Riesgos**, **Desarrollo de Software** e **Infraestructura TI**. Mi enfoque combina la visión estratégica organizacional, el cumplimiento normativo y la capacidad técnica profunda para fortalecer la resiliencia.
 
